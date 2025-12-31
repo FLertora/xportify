@@ -1,0 +1,88 @@
+#navbar header {
+  background-color: #083d77;
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* CONTENEDOR */
+#navbar .container {
+  max-width: 1200px; /* 👈 más aire */
+  margin: 0 auto;
+  padding: 0 20px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  flex-wrap: nowrap; /* 🔑 */
+}
+
+/* LOGO */
+#navbar .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: white;
+  flex-shrink: 0; 
+  
+}
+
+/* LINKS */
+#navbar .nav-links {
+
+
+  color: white;
+  text-decoration: none;
+  font-size: 12px; /* 👈 ligeramente menor */
+  font-weight: 600;
+  letter-spacing: 0.08rem;
+  padding: 6px 8px;
+  border-radius: 8px;
+}
+  
+
+#navbar .nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 12px; /* 👈 ligeramente menor */
+  font-weight: 700;
+}
+
+#navbar .nav-links a:hover {
+  background: rgba(255,255,255,0.12);
+  color: #ff9cce;
+}
+
+/* LOGIN */
+#navbar .nav-login-btn {
+  margin-left: auto;
+
+  background: linear-gradient(135deg, #ff9cce, #f472b6);
+  color: #083d77;
+
+  padding: 8px 18px;
+  border-radius: 999px;
+
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+
+  flex-shrink: 0; /* 🔑 */
+}
+/* Agrega esto para controlar el tamaño de la imagen */
+#navbar .logo img {
+  height: 40px; /* Ajusta este valor según prefieras (ej: 35px a 50px) */
+  width: auto;  /* Mantiene la proporción original para que no se deforme */
+  object-fit: contain;
+}
+
+/* Opcional: Estilo para el texto "EXPORTIFY" al lado de la imagen */
+#navbar .logo .logo-text {
+  font-size: 20px; /* Tamaño del texto */
+  font-weight: 800; /* Grosor de la letra */
+  color: #ff9cce; /* Color rosa (o usa white) */
+  letter-spacing: 1px;
+}
